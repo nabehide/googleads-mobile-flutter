@@ -21,9 +21,6 @@ repository: https://github.com/googleads/googleads-mobile-flutter/tree/main/pack
 flutter:
   plugin:
     platforms:
-      android:
-        package: io.flutter.plugins.googlemobileads
-        pluginClass: GoogleMobileAdsPlugin
       ios:
         pluginClass: FLTGoogleMobileAdsPlugin
 
